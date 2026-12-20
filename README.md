@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🎧 Auralis – Your Music, Your Space
 
-## Getting Started
+Auralis is a modern, Spotify-inspired music streaming web application built with Next.js. It offers a seamless music-listening experience with a sleek dark interface, persistent playback, playlist management, and an interactive music queue.
 
-First, run the development server:
+🌐 **Live Demo:** https://auralis-nx8h.vercel.app/
+
+## ✨ Features
+
+- 🎵 **Music Player** – Play, pause, skip, and control music.
+- 🎧 **Persistent Playback** – Music continues while navigating between pages.
+- 📂 **Playlist Management** – Create, rename, delete, and manage playlists.
+- 📋 **Queue Management** – Add, remove, and reorder songs using drag and drop.
+- 🔍 **Search** – Search for music and explore the library.
+- ❤️ **Music Library** – Browse your music collection.
+- 🎤 **Lyrics Section** – View available song lyrics.
+- 🎨 **Dynamic Interface** – Modern dark theme with cyan and violet accents.
+- 📱 **Responsive Design** – Designed for desktop and mobile screens.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework |
+| JavaScript | Application logic |
+| Tailwind CSS | Styling |
+| Zustand | State management |
+| Lucide React | Icons |
+| Framer Motion | Animations |
+| dnd-kit | Drag-and-drop queue |
+| YouTube IFrame API | Music playback |
+
+## 📸 Application Pages
+
+- Home
+- Search
+- Library
+- Playlists
+- Artist Pages
+- Album Pages
+- Music Player
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/mawaiheema-tech/auralis.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd auralis
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 5. Build for production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+## 📁 Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+src/
+├── app/
+│   ├── album/
+│   ├── artist/
+│   ├── playlist/
+│   ├── library/
+│   ├── search/
+│   └── page.js
+├── components/
+│   ├── layout/
+│   ├── player/
+│   └── playlist/
+├── data/
+├── hooks/
+└── store/
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Design
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Auralis uses a modern dark interface with:
 
-## Deploy on Vercel
+- Deep navy backgrounds
+- Cyan highlights
+- Violet accents
+- Clean layouts
+- Interactive components
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👩‍💻 Developer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Heema Mawai**
+
+- GitHub: [@mawaiheema-tech](https://github.com/mawaiheema-tech)
+- LinkedIn: [Heema Mawai](https://linkedin.com/in/heema-mawai-888aaa32a)
+
+## 📌 Future Improvements
+
+- User authentication
+- Backend integration
+- Cloud-based playlists
+- Personalized music recommendations
+- Expanded music library
+
+---
+
+⭐ If you like Auralis, consider giving this repository a star!
+
+**Built with 💜 and passion for music.**
