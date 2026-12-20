@@ -1,7 +1,7 @@
 "use client";
 
 import { useParams, useRouter } from "next/navigation";
-
+import { Suspense } from "react";
 import {
   Play,
   Music2,
@@ -13,7 +13,7 @@ import {
 
 import usePlayerStore from "@/store/playerStore";
 
-export default function PlaylistPage() {
+function PlaylistContent() {
   const { id } = useParams();
   const router = useRouter();
 
@@ -265,5 +265,18 @@ export default function PlaylistPage() {
         )}
       </section>
     </div>
+  );
+}
+export default function PlaylistPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="flex min-h-[70vh] items-center justify-center text-gray-400">
+          Loading playlist...
+        </div>
+      }
+    >
+      <PlaylistContent />
+    </Suspense>
   );
 }
